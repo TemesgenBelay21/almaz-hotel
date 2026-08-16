@@ -1,0 +1,23 @@
+<?php
+
+declare(strict_types=1);
+
+// Fill these in with a real Gmail address + App Password
+// (Google Account -> Security -> 2-Step Verification -> App Passwords)
+// to actually send emails. Until then, Mailer::send() will simply
+// fail quietly and log the attempt instead of crashing the app.
+//
+// Rename this file to mail.php (see .gitignore) and fill in your details.
+return [
+
+    'host' => 'smtp.gmail.com',
+
+    'username' => 'youremail@gmail.com',
+
+    'password' => 'your-16-char-app-password',
+
+    'port' => 587,
+
+    'from_name' => 'Almaz Hotel'
+
+];
